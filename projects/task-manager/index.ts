@@ -35,3 +35,22 @@ const tags: string[] = ["urgent", "personal"];
 
 const taskIds: (string | number)[] = ["task-1", 2, "task-3", 4, 12];
 const pendingBadge: [string, number] = ["task-1", 2];
+
+interface Entity {
+  readonly id: number;
+  createdAt: string;
+}
+
+interface User extends Entity {
+  name: string;
+  email: string;
+  role: string;
+}
+
+const alice: User = {
+  name: "Alicee",
+  email: "alice@yopmail.com",
+  role: "user",
+  id: 1,
+  createdAt: "12-dec-26",
+};
