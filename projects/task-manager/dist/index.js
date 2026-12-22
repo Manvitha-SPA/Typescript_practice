@@ -11,13 +11,18 @@ const alice = {
 };
 console.log("task", JSON.stringify(task));
 console.log("alice", JSON.stringify(alice));
-function handleRes(response) {
-    if (response.status === "success") {
-        console.log("ress", JSON.stringify(response.tasks));
-    }
-    else {
-        console.log("res msg", JSON.stringify(response.message));
-    }
+function createTask(title) {
+    return {
+        id: 10,
+        title: title,
+        completed: false,
+        priority: 1,
+    };
 }
-// printApiRes();
+const myTask = createTask("fllow");
+console.log("mytasdkss", JSON.stringify(myTask));
+const toggleTask = (id) => {
+    console.log("toggle task", id);
+};
+toggleTask("hlo");
 //# sourceMappingURL=index.js.map

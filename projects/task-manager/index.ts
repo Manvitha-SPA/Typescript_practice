@@ -90,24 +90,20 @@ const alice: User = {
 console.log("task", JSON.stringify(task));
 console.log("alice", JSON.stringify(alice));
 
-interface ApiSucess {
-  status: "success";
-  tasks: Task[];
-}
-interface ApiError {
-  status: "error";
-  message: string;
-}
-
-type ApiRes = ApiSucess | ApiError; // discriminant unions
-
-// type narrowing
-function handleRes(response: ApiRes) {
-  if (response.status === "success") {
-    console.log("ress", JSON.stringify(response.tasks));
-  } else {
-    console.log("res msg", JSON.stringify(response.message));
-  }
+function createTask(title: string, priority?: number): Task {
+  return {
+    id: 10,
+    title: title,
+    completed: false,
+    priority: priority ?? 1,
+  };
 }
 
-// printApiRes();
+const myTask = createTask("fllow");
+console.log("mytasdkss", JSON.stringify(myTask));
+
+const toggleTask = (id: number): void => {
+  console.log("toggle task", id);
+};
+
+toggleTask(1);
