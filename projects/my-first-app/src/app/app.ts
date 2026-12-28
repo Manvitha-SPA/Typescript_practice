@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { Greeting } from './greeting/greeting';
 
 @Component({
-  imports: [],
+  imports: [Greeting],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

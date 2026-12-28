@@ -90,12 +90,12 @@ const alice: User = {
 console.log("task", JSON.stringify(task));
 console.log("alice", JSON.stringify(alice));
 
-function createTask(title: string, priority?: number): Task {
+function createTask(title: string, priority: number = 1): Task {
   return {
     id: 10,
     title: title,
     completed: false,
-    priority: priority ?? 1,
+    priority: priority,
   };
 }
 
