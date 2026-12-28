@@ -8,5 +8,5 @@ import { Greeting } from './greeting/greeting';
   templateUrl: './app.html',
 })
 export class App {
-  name = 'world';
+  namee = 'world';
 }
