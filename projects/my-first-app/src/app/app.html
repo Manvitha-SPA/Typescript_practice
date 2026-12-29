@@ -1,3 +1,5 @@
-<p>ds</p>
 <h1>Hello {{ namee }}</h1>
-<app-greeting [name]="'Sarah'" />
+<p>this is a content in the app component</p>
+<p><strong>Liked count</strong>{{ likedCount }}</p>
+<app-greeting [name]="'Sarah'" (liked)="onLiked()" />
+<app-greeting [name]="'John'" (liked)="onLiked()" />

@@ -1,4 +1,4 @@
-import { Component, ViewEncapsulation, Input } from '@angular/core';
+import { Component, ViewEncapsulation, Input, Output, EventEmitter } from '@angular/core';
 
 @Component({
   imports: [],
@@ -10,4 +10,9 @@ import { Component, ViewEncapsulation, Input } from '@angular/core';
 export class Greeting {
   greet = 'Hello,Good morning';
   @Input() name = '';
+  @Output() liked = new EventEmitter();
+  onLike() {
+    console.log('event trigged in the greeting component');
+    this.liked.emit();
+  }
 }

@@ -9,4 +9,8 @@ import { Greeting } from './greeting/greeting';
 })
 export class App {
   namee = 'world';
+  likedCount = 0;
+  onLiked() {
+    this.likedCount += 1;
+  }
 }
